@@ -1,0 +1,17 @@
+/*
+Theme Name: pgihematology
+Theme URI: https://pgihematology.com/
+Author: Faiz Alam
+Author URI: https://faizalam.in/
+Description: Custom WordPress theme for the Department of Hematology and Department of Clinical Hematology & Medical Oncology (CHMO), PGIMER Chandigarh. Built with HTML, CSS, Tailwind CSS, JavaScript, and PHP.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: pgihematology
+Tags: medical, university, custom-menu, custom-logo, full-width-template
+*/
+
+/* Base styles are loaded via assets/css/main.css and Tailwind CSS */

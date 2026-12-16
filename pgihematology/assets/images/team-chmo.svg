@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" rx="16" fill="#F6D8D8"/>
+  <circle cx="400" cy="210" r="70" fill="#8A0303" opacity="0.85"/>
+  <circle cx="230" cy="245" r="55" fill="#C43131" opacity="0.75"/>
+  <circle cx="570" cy="245" r="55" fill="#C43131" opacity="0.75"/>
+  <path d="M140 430c0-60 40-100 90-100s90 40 90 100z" fill="#C43131" opacity="0.75"/>
+  <path d="M480 430c0-60 40-100 90-100s90 40 90 100z" fill="#C43131" opacity="0.75"/>
+  <path d="M280 450c0-75 50-125 120-125s120 50 120 125z" fill="#8A0303" opacity="0.9"/>
+  <text x="400" y="535" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#8A0303">Department of Clinical Hematology &amp; Oncology</text>
+</svg>
